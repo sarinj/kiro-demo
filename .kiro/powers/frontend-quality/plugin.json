@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "frontend-quality",
+  "version": "1.0.0",
+  "description": "Review accessibility, responsive layouts and React performance. Verify local user journeys with Playwright and report reproducible UI issues.",
+  "author": { "name": "Daylist contributors" },
+  "keywords": [
+    "frontend quality",
+    "accessibility audit",
+    "keyboard audit",
+    "responsive layout",
+    "mobile overflow",
+    "react performance",
+    "playwright smoke test",
+    "browser flow",
+    "ui quality"
+  ]
+}
