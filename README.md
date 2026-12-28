@@ -3,6 +3,7 @@
 A small React Router checklist for learning how Kiro gets project context and runs checks.
 Start with the [Kiro lab](.kiro/README.md) for three skills, a read-only reviewer,
 four hooks and an unfinished feature exercise.
+Try the optional [Frontend Quality Power](.kiro/powers/frontend-quality/README.md) for browser and React reviews.
 The app uses Vite, TypeScript, Tailwind CSS and shadcn/ui. It saves tasks in
 this browser. The five sample tasks appear on first use.
 

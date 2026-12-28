@@ -13,6 +13,7 @@ the workspace. Use the default agent for the skills and spec exercise.
 | Automate a check | [Hooks](hooks/) | An agent edit or completed spec task runs a local command. |
 | Limit tool access | [Reviewer](agents/reviewer.json) | Only read tools are available. |
 | Implement a change in stages | [Specs](specs/add-task-filter/tasks.md) | Each task cites the requirements it covers. |
+| Package a reusable toolkit | [Frontend Quality Power](powers/frontend-quality/README.md) | Install five review skills with an isolated Playwright browser. |
 
 ## Try it without changing files
 

@@ -31,3 +31,6 @@ coverage/
 playwright-report/
 test-results/
 *.tsbuildinfo
+
+# Playwright MCP session artifacts
+.playwright-mcp/
