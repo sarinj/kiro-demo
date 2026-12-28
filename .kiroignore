@@ -1,0 +1,20 @@
+# Local credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Test output and local logs
+coverage/
+playwright-report/
+test-results/
+.playwright-mcp/
+logs/
+*.log
