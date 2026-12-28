@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans/index.css';
+
+:root {
+  --primary: #ce4814;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans Variable', sans-serif;
+  --color-background: #faf9f6;
+  --color-foreground: #282520;
+  --color-primary: var(--primary);
+  --color-primary-foreground: white;
+  --color-border: #ece9e3;
+  --color-input: #e3dfd9;
+  --color-muted-foreground: #746f68;
+  --color-accent: #f6f3ed;
+  --color-accent-foreground: #292621;
+  --color-ring: #d04b14;
+  --color-destructive: #be3219;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:enabled {
+    cursor: pointer;
+  }
+}

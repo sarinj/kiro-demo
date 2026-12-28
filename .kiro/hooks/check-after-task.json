@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "check-after-task",
+      "description": "Run lint, tests, type checking and a production build after a spec task.",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "bun run check" },
+      "timeout": 60
+    }
+  ]
+}

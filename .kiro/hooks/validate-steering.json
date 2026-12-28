@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "validate-steering",
+      "description": "Check steering frontmatter, file patterns and live references after a guide changes.",
+      "trigger": "PostFileSave",
+      "matcher": "(^|/)\\.kiro/steering/.*\\.md$",
+      "action": { "type": "command", "command": "bun run test:all tests/kiro/steering.test.ts" },
+      "timeout": 20
+    }
+  ]
+}

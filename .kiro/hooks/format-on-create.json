@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "format-on-create",
+      "description": "Format the new file with Prettier and lint TypeScript with Oxlint.",
+      "trigger": "PostFileCreate",
+      "matcher": "(^|/)((src|tests|scripts)/.*|vite.config)\\.(tsx?|css)$",
+      "action": { "type": "command", "command": "bun run scripts/format-on-save.ts" },
+      "timeout": 15
+    }
+  ]
+}

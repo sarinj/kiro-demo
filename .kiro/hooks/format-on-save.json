@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "format-on-save",
+      "description": "Format the edited file with Prettier and lint TypeScript with Oxlint.",
+      "trigger": "PostFileSave",
+      "matcher": "(^|/)((src|tests|scripts)/.*|vite.config)\\.(tsx?|css)$",
+      "action": { "type": "command", "command": "bun run scripts/format-on-save.ts" },
+      "timeout": 15
+    }
+  ]
+}
