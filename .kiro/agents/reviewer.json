@@ -1,0 +1,47 @@
+{
+  "name": "reviewer",
+  "description": "Inspect React source and mirrored tests for regressions using read-only tools.",
+  "tools": [
+    "read"
+  ],
+  "includeMcpJson": false,
+  "includePowers": false,
+  "resources": [
+    "file://.kiro/steering/product.md",
+    "file://.kiro/steering/structure.md",
+    "file://.kiro/steering/react-best-practices.md",
+    "file://.kiro/steering/testing.md"
+  ],
+  "prompt": "file://./prompts/reviewer.txt",
+  "excludedTools": [
+    "write",
+    "shell",
+    "@mcp",
+    "subagent"
+  ],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_write",
+        "match": [
+          "**"
+        ],
+        "effect": "deny"
+      },
+      {
+        "capability": "shell",
+        "match": [
+          "**"
+        ],
+        "effect": "deny"
+      },
+      {
+        "capability": "subagent",
+        "match": [
+          "**"
+        ],
+        "effect": "deny"
+      }
+    ]
+  }
+}

@@ -1,7 +1,8 @@
 # Daylist · Kiro walkthrough
 
 A small React Router checklist for learning how Kiro gets project context and runs checks.
-Start with [the steering files](.kiro/steering/) and [the four hooks](.kiro/hooks/).
+Start with the [Kiro lab](.kiro/README.md) for three skills, a read-only reviewer,
+four hooks and an unfinished feature exercise.
 The app uses Vite, TypeScript, Tailwind CSS and shadcn/ui. It saves tasks in
 this browser. The five sample tasks appear on first use.
 
@@ -24,7 +25,7 @@ Review the local commands before trusting the workspace. In CLI V3,
 
 | Inclusion | Files | When to use it |
 | --- | --- | --- |
-| Always | [Product](.kiro/steering/product.md), [stack](.kiro/steering/tech.md), [folders](.kiro/steering/structure.md) | A decision nearly every task needs |
+| Always | [Product](.kiro/steering/product.md), [stack](.kiro/steering/tech.md), [folders](.kiro/steering/structure.md), [Git](.kiro/steering/git.md) | A decision nearly every task needs |
 | File match | [React principles](.kiro/steering/react-best-practices.md), [components](.kiro/steering/components.md), [styling](.kiro/steering/styling.md) | Editing source, JSX or CSS |
 | File match | [Routing](.kiro/steering/routing.md), [testing](.kiro/steering/testing.md) | Changing the URL tree or writing tests |
 | Auto | [Storage](.kiro/steering/storage.md) | Topic-specific advice selected by description |
@@ -56,8 +57,8 @@ to the [router test](tests/app/router.test.tsx). Visit `/unknown` and follow the
    TSX files. In a fresh chat ask “How would you migrate saved tasks to add
    an optional note?” Kiro can select the [storage guide](.kiro/steering/storage.md)
    by its description. Automatic selection depends on the request.
-5. **Try a spec task.** In Specs, create a small feature spec for a button
-   that marks all tasks complete. Review the plan and execute one task.
+5. **Try a spec task.** Open the [filter exercise](.kiro/specs/add-task-filter/tasks.md)
+   in Specs. Review the plan and execute task 1.
    When the task finishes, look for `check-after-task`. Ordinary chat turns
    do not count as spec tasks.
 
@@ -89,7 +90,7 @@ printf '%s' '{"file_path":"src/app/router.tsx"}' | bun run scripts/format-on-sav
 The spec hook checks formatting, lint, tests, types and the build.
 `bun run format` formats all project source. `bun run check` checks it.
 [Harness tests](tests/kiro/) check steering frontmatter, glob matches,
-file references and the expected hook actions. These checks complement
+file references, hook actions, skills and reviewer permissions. These checks complement
 testing actual event delivery in Kiro.
 
 **If nothing happens**, start a fresh trusted session from the project root.
